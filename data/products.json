@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop",
+    "price": 999.99,
+    "description": "High-performance laptop for professionals",
+    "category": "Electronics",
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "description": "Ergonomic wireless mouse",
+    "category": "Electronics",
+    "stock": 50
+  },
+  {
+    "id": 3,
+    "name": "USB-C Cable",
+    "price": 9.99,
+    "description": "High-quality USB-C charging cable",
+    "category": "Accessories",
+    "stock": 100
+  },
+  {
+    "id": 4,
+    "name": "Mechanical Keyboard",
+    "price": 129.99,
+    "description": "RGB mechanical gaming keyboard",
+    "category": "Electronics",
+    "stock": 25
+  },
+  {
+    "id": 5,
+    "name": "Monitor",
+    "price": 299.99,
+    "description": "4K Ultra HD monitor",
+    "category": "Electronics",
+    "stock": 10
+  }
+]

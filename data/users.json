@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "email": "admin@test.com",
+    "password": "admin123",
+    "name": "Admin User",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "email": "locked@test.com",
+    "password": "user123",
+    "name": "Locked User",
+    "status": "locked"
+  },
+  {
+    "id": 3,
+    "email": "user@test.com",
+    "password": "user123",
+    "name": "Test User",
+    "status": "active"
+  }
+]
